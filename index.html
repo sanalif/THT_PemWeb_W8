@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio - Ikhsan Alif</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Ikhsan Alif</h1>
+    <p>Mahasiswa Computer Science | Web Developer | UI/UX Enthusiast</p>
+  </header>
+
+  <nav>
+    <a href="#about">Tentang</a>
+    <a href="#skills">Keterampilan</a>
+    <a href="#projects">Proyek</a>
+    <a href="#contact">Kontak</a>
+  </nav>
+
+  <section id="about" class="about">
+    <img src="PP.jpeg" alt="Foto Profil">
+    <h2>Tentang Saya</h2>
+    <p>
+      Halo! Saya <b>Ikhsan Alif</b>, seorang mahasiswa <i>Computer Science</i> yang bersemangat dalam dunia 
+      pengembangan web, desain antarmuka, dan teknologi. Saya suka memecahkan masalah dengan kode 
+      dan menciptakan solusi digital yang estetik dan efisien. Tujuan saya adalah menjadi 
+      seorang developer profesional yang terus berkembang dan berkontribusi dalam inovasi teknologi.
+    </p>
+  </section>
+
+  <section id="skills" class="skills">
+    <h2>Keterampilan</h2>
+    <div class="skills-list">
+      <div class="skill-item">C++</div>
+      <div class="skill-item">Java</div>
+      <div class="skill-item">Python</div>
+      <div class="skill-item">HTML</div>
+      <div class="skill-item">CSS</div>
+      <div class="skill-item">Microsoft Office</div>
+      <div class="skill-item">Canva</div>
+    </div>
+  </section>
+
+  <section id="projects" class="projects">
+    <h2>Proyek Terbaru</h2>
+    <div class="card">
+        <div class="project-item">
+            <img src="chef.png" alt="Web Chef Pro">
+            <h3>Web Chef Pro</h3>
+            <p>
+                Platform resep & manajemen dapur digital dengan pencarian resep,
+                kalkulator nutrisi, dan tampilan interaktif.
+            </p>
+        </div>
+
+        <div class="project-item">
+            <img src="porto.png" alt="Portfolio Personal">
+            <h3>Portfolio Personal</h3>
+            <p>
+                Website portofolio elegan yang menampilkan profil, karya, dan kontak profesional.
+            </p>
+        </div>  
+
+        <div class="project-item">
+            <h3>Audio Noise Reducer</h3>
+            <p>
+                Project untuk mengurangi kebisingan audio real-time dengan FFT digital filter.
+            </p>
+        </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Hubungi Saya</h2>
+    <p>Ingin berkolaborasi? Kirim pesan melalui form berikut:</p>
+
+    <div id="success-message"></div>
+
+    <form id="contact-form" class="contact-form">
+      <label for="name">Nama</label>
+      <input type="text" id="name" placeholder="Masukkan Nama Anda">
+      <small class="error" id="name-error"></small>
+
+      <label for="email">Email</label>
+      <input type="text" id="email" placeholder="Masukkan Email Anda">
+      <small class="error" id="email-error"></small>
+
+      <label for="message">Pesan</label>
+      <textarea id="message" rows="5" placeholder="Tulis pesan Anda..."></textarea>
+      <small class="error" id="message-error"></small>
+
+      <button type="submit" class="submit-btn">Kirim</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Ikhsan Alif — My Portofolio</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
